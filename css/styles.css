@@ -1,0 +1,260 @@
+/* ==========================================================================
+   Malik Asasa – AI & Machine Learning Engineer
+   Global Theme, Custom 6px Scrollbar, Selection, Cards & Animations
+   ========================================================================== */
+
+:root {
+  --bg-obsidian: #050505;
+  --accent-gold: #D4AF37;
+  --text-primary: #e5e5e5;
+  --scrollbar-track: #0a0a0a;
+  --scrollbar-thumb: #333333;
+  --scrollbar-thumb-hover: #555555;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--bg-obsidian);
+  color: var(--text-primary);
+  font-family: 'Merriweather', Georgia, serif;
+  min-height: 100%;
+  scroll-behavior: smooth;
+}
+
+/* Text Selection Styling (Gold Accent Tint) */
+::selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: #ffffff;
+}
+
+::-moz-selection {
+  background: rgba(212, 175, 55, 0.3);
+  color: #ffffff;
+}
+
+/* Custom 6px Dark Scrollbar (WebKit / Blink exact 6px spec) */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+/* Standard CSS Scrollbar Fallback for Firefox (browsers without ::-webkit-scrollbar) */
+@supports not selector(::-webkit-scrollbar) {
+  html {
+    scrollbar-width: thin;
+    scrollbar-color: var(--scrollbar-thumb-hover) var(--scrollbar-track);
+  }
+}
+
+/* Fixed Fullscreen 3D Canvas Container — strictly behind text & non-blocking */
+#canvas-container {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+#canvas-container canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* Monumental Responsive Hero Typography (Mobile, Tablet, Laptop, Desktop) */
+.hero-heading-slot {
+  display: grid;
+}
+
+.hero-heading-slot > * {
+  grid-area: 1 / 1;
+}
+
+.hero-heading-underlay {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-heading {
+  font-size: clamp(2.5rem, 7.6vw, 7.6rem);
+  font-feature-settings: "liga" 1, "kern" 1;
+}
+
+@media (max-width: 479px) {
+  .hero-heading {
+    font-size: clamp(2.05rem, 9.2vw, 3.1rem);
+  }
+}
+
+/* Progressive Fade-Up Entrance Animation (0 -> 1 opacity, 20px -> 0 Y over 1s) */
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  will-change: opacity, transform;
+}
+
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+.delay-600 { animation-delay: 0.6s; }
+.delay-700 { animation-delay: 0.7s; }
+
+/* Scroll-triggered Progressive Reveal (progressive enhancement via JS) */
+.js-reveal .reveal-up {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.85s cubic-bezier(0.16, 1, 0.3, 1),
+    transform 0.85s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.js-reveal .reveal-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Navigation Hover Interaction: Leading Index shifts translateX(-2px) */
+.nav-item .nav-index {
+  display: inline-block;
+  transform: translateX(0);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.3s ease, opacity 0.3s ease;
+}
+
+.nav-item:hover .nav-index,
+.nav-item:focus-visible .nav-index {
+  transform: translateX(-2px);
+}
+
+/* Social Link Arrow Reveal on Hover */
+.social-link .social-arrow {
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.social-link:hover .social-arrow,
+.social-link:focus-visible .social-arrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* Touch devices without hover: keep subtle visible arrow affordance */
+@media (hover: none) {
+  .social-link .social-arrow {
+    opacity: 0.75;
+    transform: translate(0, 0);
+  }
+}
+
+/* Obsidian Luxury Cards & Badges */
+.obsidian-card {
+  background: rgba(10, 10, 10, 0.86);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  transition: border-color 0.4s ease, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.4s ease;
+}
+
+.project-card:hover {
+  border-color: rgba(212, 175, 55, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(212, 175, 55, 0.12);
+}
+
+.obsidian-card-live {
+  border-color: rgba(212, 175, 55, 0.32);
+  background: linear-gradient(
+    135deg,
+    rgba(20, 17, 10, 0.9) 0%,
+    rgba(10, 10, 10, 0.88) 55%,
+    rgba(14, 12, 8, 0.9) 100%
+  );
+}
+
+.skill-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.75rem;
+  line-height: 1.2;
+  color: #e5e5e5;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+  transition: border-color 0.3s ease, color 0.3s ease, background-color 0.3s ease;
+}
+
+.skill-pill:hover {
+  border-color: rgba(212, 175, 55, 0.55);
+  color: #D4AF37;
+  background: rgba(212, 175, 55, 0.08);
+}
+
+.tech-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.04em;
+  color: #d4d4d4;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html,
+  body {
+    scroll-behavior: auto;
+  }
+
+  .fade-up,
+  .js-reveal .reveal-up {
+    animation: none;
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+
+  .animate-ping {
+    animation: none;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
+}

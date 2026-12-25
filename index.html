@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malik Asasa – AI &amp; Machine Learning Engineer</title>
+  <meta
+    name="description"
+    content="Malik Asasa — AI & Machine Learning Engineer, Python Developer, and Computer Vision Enthusiast based in Sargodha, Pakistan. Building intelligent applications and scalable software systems."
+  />
+  <meta name="author" content="Malik Asasa" />
+  <meta name="theme-color" content="#050505" />
+  <meta property="og:title" content="Malik Asasa – AI & Machine Learning Engineer" />
+  <meta
+    property="og:description"
+    content="AI & Machine Learning Engineer | Python Developer | Computer Vision Enthusiast. Featured projects in Deep Learning, Computer Vision, SaaS, and Web Development."
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050505'/%3E%3Crect x='2' y='2' width='60' height='60' rx='10' fill='none' stroke='%23D4AF37' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-size='28' fill='%23D4AF37'%3EMA%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google Fonts: Playfair Display & Merriweather -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#050505',
+            gold: '#D4AF37',
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            body: ['"Merriweather"', 'Georgia', 'serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body class="bg-[#050505] text-[#e5e5e5] font-body antialiased overflow-x-hidden">
+  <!-- Fullscreen Three.js 3D Canvas Layer (Strictly behind all text, z-index: 0, pointer-events: none) -->
+  <div
+    id="canvas-container"
+    class="fixed inset-0 z-0 pointer-events-none"
+    aria-hidden="true"
+  ></div>
+
+  <!--
+    First-Fold Editorial Shell:
+    Intentionally does NOT set z-index, opacity, transform, or isolation so the
+    two large hero headings with `mix-blend-overlay` composite directly against
+    the live Three.js WebGL canvas at z-index: 0.
+  -->
+  <div class="min-h-screen flex flex-col justify-between px-6 py-6 sm:px-10 sm:py-8 md:px-12 md:py-8 lg:px-14 lg:py-8 xl:px-16 xl:py-9">
+
+    <!-- ==================== HEADER (12-Column Responsive Grid) ==================== -->
+    <header class="relative z-10 w-full">
+      <div class="grid grid-cols-12 gap-y-5 gap-x-4 items-start border-b border-white/10 pb-5 md:pb-6">
+
+        <!-- Col 1: Personal Brand Identity -->
+        <div class="col-span-7 sm:col-span-6 lg:col-span-3 xl:col-span-2 fade-up">
+          <a
+            href="#top"
+            class="group inline-flex flex-col focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37]"
+          >
+            <span class="font-display text-xl sm:text-2xl tracking-[0.12em] text-white uppercase leading-none transition-colors duration-300 group-hover:text-[#D4AF37] whitespace-nowrap">
+              MALIK ASASA
+            </span>
+            <span class="font-display italic text-xs text-neutral-400 tracking-[0.05em] mt-1.5 whitespace-nowrap">
+              AI &amp; ML Engineer
+            </span>
+          </a>
+        </div>
+
+        <!-- Col 2: Current Status (Pulsing Gold Indicator) -->
+        <div class="col-span-6 sm:col-span-6 lg:col-span-2 xl:col-span-2 order-3 sm:order-2 lg:order-2 fade-up delay-100">
+          <p class="text-[10px] uppercase tracking-[0.22em] text-neutral-500 mb-1.5">
+            Availability
+          </p>
+          <div class="flex items-center gap-2.5">
+            <span class="relative flex h-2.5 w-2.5 shrink-0" aria-hidden="true">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D4AF37] opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-[#D4AF37] shadow-[0_0_8px_rgba(212,175,55,0.85)]"></span>
+            </span>
+            <span class="text-xs text-neutral-200 tracking-wide whitespace-nowrap">
+              Open to Opportunities
+            </span>
+          </div>
+        </div>
+
+        <!-- Col 3: Location & Live Pakistan Standard Time Clock -->
+        <div class="col-span-6 sm:col-span-6 lg:col-span-2 xl:col-span-2 order-4 sm:order-3 lg:order-3 fade-up delay-200">
+          <p class="text-[10px] uppercase tracking-[0.22em] text-neutral-500 mb-1.5">
+            Location
+          </p>
+          <div class="flex flex-wrap items-baseline gap-x-2 gap-y-0.5 text-xs">
+            <span class="text-neutral-200 tracking-wide whitespace-nowrap">Sargodha, Pakistan</span>
+            <span class="text-neutral-600" aria-hidden="true">/</span>
+            <span
+              id="clock"
+              class="text-[#D4AF37] font-mono text-[11px] tracking-[0.12em] tabular-nums whitespace-nowrap"
+              aria-live="off"
+              title="Current local time in Sargodha, Pakistan (PKT)"
+            >--:--</span>
+          </div>
+        </div>
+
+        <!-- Col 4: Navigation & Pill Wipe CTA -->
+        <div class="col-span-5 sm:col-span-6 lg:col-span-5 xl:col-span-6 order-2 sm:order-4 lg:order-4 flex flex-col lg:flex-row items-end lg:items-center justify-end gap-4 sm:gap-4 lg:gap-5 xl:gap-6 fade-up delay-300">
+          <nav aria-label="Primary Navigation" class="hidden sm:flex flex-wrap xl:flex-nowrap items-center justify-end gap-x-4 gap-y-2 xl:gap-x-5">
+            <a
+              href="#about"
+              class="nav-item group inline-flex items-baseline gap-1 text-[11px] xl:text-xs tracking-[0.13em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+            >
+              <span class="nav-index font-mono text-[10px] text-[#D4AF37]/65 transition-all duration-300 group-hover:text-[#D4AF37]">01</span>
+              <span>About</span>
+            </a>
+            <a
+              href="#skills"
+              class="nav-item group inline-flex items-baseline gap-1 text-[11px] xl:text-xs tracking-[0.13em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+            >
+              <span class="nav-index font-mono text-[10px] text-[#D4AF37]/65 transition-all duration-300 group-hover:text-[#D4AF37]">02</span>
+              <span>Skills</span>
+            </a>
+            <a
+              href="#projects"
+              class="nav-item group inline-flex items-baseline gap-1 text-[11px] xl:text-xs tracking-[0.13em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+            >
+              <span class="nav-index font-mono text-[10px] text-[#D4AF37]/65 transition-all duration-300 group-hover:text-[#D4AF37]">03</span>
+              <span>Projects</span>
+            </a>
+            <a
+              href="#journey"
+              class="nav-item group inline-flex items-baseline gap-1 text-[11px] xl:text-xs tracking-[0.13em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+            >
+              <span class="nav-index font-mono text-[10px] text-[#D4AF37]/65 transition-all duration-300 group-hover:text-[#D4AF37]">04</span>
+              <span>Journey</span>
+            </a>
+            <a
+              href="#contact"
+              class="nav-item group inline-flex items-baseline gap-1 text-[11px] xl:text-xs tracking-[0.13em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+            >
+              <span class="nav-index font-mono text-[10px] text-[#D4AF37]/65 transition-all duration-300 group-hover:text-[#D4AF37]">05</span>
+              <span>Contact</span>
+            </a>
+          </nav>
+
+          <!-- Pill CTA Button with Left-to-Right Gold Background Wipe -->
+          <a
+            href="#contact"
+            class="pill-cta relative inline-flex items-center justify-center gap-2 px-4 py-2 sm:px-5 sm:py-2.5 rounded-full overflow-hidden border border-white/20 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-white transition-colors duration-500 hover:border-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] group shrink-0"
+          >
+            <span
+              class="absolute inset-0 bg-[#D4AF37] w-full h-full -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0"
+              aria-hidden="true"
+            ></span>
+            <span class="relative z-10 transition-colors duration-500 group-hover:text-[#050505] font-medium whitespace-nowrap">
+              Contact Me
+            </span>
+            <i
+              data-lucide="arrow-up-right"
+              class="relative z-10 w-3.5 h-3.5 text-[#D4AF37] transition-all duration-500 group-hover:text-[#050505] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              aria-hidden="true"
+            ></i>
+          </a>
+        </div>
+
+        <!-- Mobile Compact Navigation Row (< 640px) -->
+        <nav
+          aria-label="Mobile Navigation"
+          class="col-span-12 order-5 flex sm:hidden flex-wrap items-center justify-between gap-x-3 gap-y-2.5 pt-3 border-t border-white/10 fade-up delay-300"
+        >
+          <a
+            href="#about"
+            class="nav-item group inline-flex items-baseline gap-1 text-[10px] tracking-[0.12em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+          >
+            <span class="nav-index font-mono text-[9px] text-[#D4AF37]/75 group-hover:text-[#D4AF37]">01</span>
+            <span>About</span>
+          </a>
+          <a
+            href="#skills"
+            class="nav-item group inline-flex items-baseline gap-1 text-[10px] tracking-[0.12em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+          >
+            <span class="nav-index font-mono text-[9px] text-[#D4AF37]/75 group-hover:text-[#D4AF37]">02</span>
+            <span>Skills</span>
+          </a>
+          <a
+            href="#projects"
+            class="nav-item group inline-flex items-baseline gap-1 text-[10px] tracking-[0.12em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+          >
+            <span class="nav-index font-mono text-[9px] text-[#D4AF37]/75 group-hover:text-[#D4AF37]">03</span>
+            <span>Projects</span>
+          </a>
+          <a
+            href="#journey"
+            class="nav-item group inline-flex items-baseline gap-1 text-[10px] tracking-[0.12em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+          >
+            <span class="nav-index font-mono text-[9px] text-[#D4AF37]/75 group-hover:text-[#D4AF37]">04</span>
+            <span>Journey</span>
+          </a>
+          <a
+            href="#contact"
+            class="nav-item group inline-flex items-baseline gap-1 text-[10px] tracking-[0.12em] uppercase text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+          >
+            <span class="nav-index font-mono text-[9px] text-[#D4AF37]/75 group-hover:text-[#D4AF37]">05</span>
+            <span>Contact</span>
+          </a>
+        </nav>
+
+      </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <!--
+      Note: No z-index or isolation on <main> so both large headings blend directly
+      with the fixed WebGL TorusKnot + 100 golden sparks behind them via mix-blend-overlay.
+    -->
+    <main id="top" class="flex-grow flex flex-col justify-center py-10 sm:py-14 md:py-16 lg:py-8 xl:py-10">
+      <div class="w-full max-w-[1600px] mx-auto flex flex-col justify-between gap-4 sm:gap-5 md:gap-6">
+
+        <!-- Personal Greeting Eyebrow -->
+        <div class="relative z-10 flex flex-wrap items-center justify-between gap-3 text-[11px] sm:text-xs uppercase tracking-[0.22em] text-neutral-200 [text-shadow:0_1px_12px_rgba(5,5,5,0.95)] fade-up delay-200">
+          <span class="inline-flex items-center gap-3">
+            <span class="w-6 h-px bg-[#D4AF37]/80 shrink-0" aria-hidden="true"></span>
+            <span>Hi, I&rsquo;m Malik Asasa.</span>
+          </span>
+          <span class="hidden md:inline-flex items-center gap-2 text-neutral-400 font-mono text-[10px] tracking-[0.2em] whitespace-nowrap">
+            <span>32.0836&deg; N</span>
+            <span class="text-[#D4AF37]/70">/</span>
+            <span>72.6711&deg; E</span>
+          </span>
+        </div>
+
+        <!-- Split Monumental Hero Headings (BOTH preserve mix-blend-overlay in root stacking context) -->
+        <div class="flex flex-col my-1 sm:my-2 md:my-3">
+          <!-- Primary Upper Heading -->
+          <div class="hero-heading-slot text-left">
+            <span
+              aria-hidden="true"
+              class="hero-heading hero-heading-underlay font-display font-normal text-[#e6e1d5]/[0.46] tracking-[-0.03em] leading-[0.92] text-left pointer-events-none select-none fade-up delay-300"
+            >
+              AI &amp; Machine
+            </span>
+            <h1
+              class="hero-heading hero-heading-overlay relative z-10 font-display font-normal text-white/90 mix-blend-overlay tracking-[-0.03em] leading-[0.92] text-left fade-up delay-300"
+            >
+              AI &amp; Machine
+            </h1>
+          </div>
+
+          <!-- Secondary Lower Heading -->
+          <div class="hero-heading-slot text-right self-end mt-1 sm:mt-2">
+            <span
+              aria-hidden="true"
+              class="hero-heading hero-heading-underlay font-display italic font-normal text-[#e6e1d5]/[0.46] tracking-[-0.025em] leading-[0.94] text-right pointer-events-none select-none fade-up delay-400"
+            >
+              Learning Engineer
+            </span>
+            <h2
+              class="hero-heading hero-heading-overlay relative z-10 font-display italic font-normal text-white/90 mix-blend-overlay tracking-[-0.025em] leading-[0.94] text-right fade-up delay-400"
+            >
+              Learning Engineer
+            </h2>
+          </div>
+        </div>
+
+        <!-- Role Tagline, Introduction & Primary Actions -->
+        <div class="relative z-10 flex flex-col lg:flex-row lg:items-end justify-between gap-6 pt-2 [text-shadow:0_1px_14px_rgba(5,5,5,0.95)] fade-up delay-500">
+          <div class="max-w-3xl space-y-3">
+            <p class="text-[11px] sm:text-xs uppercase tracking-[0.14em] text-[#D4AF37] font-medium">
+              AI &amp; Machine Learning Engineer &nbsp;|&nbsp; Python Developer &nbsp;|&nbsp; Computer Vision Enthusiast
+            </p>
+            <p class="max-w-2xl text-xs sm:text-sm leading-relaxed text-neutral-200/95 font-light">
+              I build intelligent applications using Python, Machine Learning, Deep Learning, and Computer Vision. I enjoy developing practical AI solutions and scalable software systems.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 sm:gap-4 shrink-0">
+            <!-- Primary Action: Featured Projects -->
+            <a
+              href="#projects"
+              class="pill-cta relative inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full overflow-hidden border border-[#D4AF37]/60 bg-[#050505]/70 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-white transition-colors duration-500 hover:border-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] group"
+            >
+              <span
+                class="absolute inset-0 bg-[#D4AF37] w-full h-full -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0"
+                aria-hidden="true"
+              ></span>
+              <span class="relative z-10 transition-colors duration-500 group-hover:text-[#050505] font-medium whitespace-nowrap">
+                Featured Projects
+              </span>
+              <i
+                data-lucide="arrow-down"
+                class="relative z-10 w-3.5 h-3.5 text-[#D4AF37] transition-all duration-500 group-hover:text-[#050505] group-hover:translate-y-0.5"
+                aria-hidden="true"
+              ></i>
+            </a>
+
+            <!-- Secondary Action: View CV (Opens PDF inline immediately) -->
+            <a
+              href="./assets/Malik_Asasa_CV.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-[#D4AF37]/45 bg-[#050505]/70 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-neutral-100 transition-colors duration-300 hover:border-[#D4AF37] hover:text-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37]"
+            >
+              <i data-lucide="file-text" class="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+              <span>View CV</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-75" aria-hidden="true"></i>
+            </a>
+
+            <!-- Tertiary Action: Verified GitHub -->
+            <a
+              href="https://github.com/asasa0x"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full border border-white/15 bg-[#050505]/70 text-[11px] sm:text-xs uppercase tracking-[0.16em] text-neutral-200 transition-colors duration-300 hover:border-[#D4AF37]/70 hover:text-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37]"
+            >
+              <svg class="w-3.5 h-3.5 text-[#D4AF37] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              <span>GitHub</span>
+              <i data-lucide="arrow-up-right" class="w-3.5 h-3.5 opacity-75" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- Hero Bottom Micro-Bar -->
+    <div class="relative z-10 w-full border-t border-white/10 pt-4 flex flex-wrap items-center justify-between gap-3 text-[10px] uppercase tracking-[0.22em] text-neutral-400 [text-shadow:0_1px_12px_rgba(5,5,5,0.95)] fade-up delay-600">
+      <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1">
+        <span class="inline-flex items-center gap-1.5 text-[#D4AF37] whitespace-nowrap">
+          <i data-lucide="sparkles" class="w-3.5 h-3.5 shrink-0" aria-hidden="true"></i>
+          <span>Interactive 3D Canvas</span>
+        </span>
+        <span class="text-neutral-600" aria-hidden="true">&bull;</span>
+        <span class="whitespace-nowrap">Move cursor to sculpt</span>
+      </div>
+      <a
+        href="#about"
+        class="inline-flex items-center gap-2 text-neutral-300 hover:text-[#D4AF37] transition-colors duration-300 whitespace-nowrap"
+      >
+        <span>Scroll to Explore</span>
+        <i data-lucide="arrow-down" class="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+      </a>
+    </div>
+
+  </div>
+
+  <!-- ==================== PORTFOLIO CONTENT SECTIONS ==================== -->
+  <!--
+    Subtle dark gradient veil over the fixed 3D canvas keeps the golden wireframe
+    and sparks visible in negative space while guaranteeing crisp reading contrast.
+  -->
+  <div class="relative z-10 bg-gradient-to-b from-transparent via-[#050505]/78 to-[#050505]/92">
+
+    <!-- ==================== 01. ABOUT ME ==================== -->
+    <section id="about" class="scroll-mt-8 px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Section Title Column -->
+        <div class="lg:col-span-5 reveal-up">
+          <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+            01 / About Me
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-white tracking-tight leading-[1.08]">
+            Engineering Practical <span class="italic text-[#D4AF37]">Intelligence</span>
+          </h2>
+          <p class="mt-5 text-xs uppercase tracking-[0.2em] text-neutral-400 inline-flex items-center gap-2">
+            <i data-lucide="map-pin" class="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+            <span>Sargodha, Pakistan</span>
+          </p>
+        </div>
+
+        <!-- Bio & Focus Details Column -->
+        <div class="lg:col-span-7 space-y-6 reveal-up">
+          <div class="obsidian-card p-6 sm:p-8 space-y-4">
+            <p class="text-sm sm:text-[15px] leading-relaxed text-neutral-200 font-light">
+              Hi, I&rsquo;m <strong class="font-normal text-white">Malik Asasa</strong> &mdash; an AI &amp; Machine Learning Engineer, Python Developer, and Computer Vision Enthusiast focused on transforming machine learning research into dependable, real-world software.
+            </p>
+            <p class="text-xs sm:text-sm leading-relaxed text-neutral-300/90 font-light">
+              My work spans Deep Learning and Computer Vision systems &mdash; including image preprocessing, classification pipelines, and neural network training with PyTorch, EfficientNet-B0, OpenCV, and YuNet &mdash; alongside full-stack SaaS applications and live web platforms powered by Python, Flask, PostgreSQL, and REST APIs.
+            </p>
+
+            <!-- Core Pillars Strip -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4 border-t border-white/10">
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">Focus Area</p>
+                <p class="text-xs text-neutral-200">AI, Deep Learning &amp; Vision</p>
+              </div>
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">Engineering</p>
+                <p class="text-xs text-neutral-200">Python, Flask &amp; SaaS Systems</p>
+              </div>
+              <div>
+                <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">Education</p>
+                <p class="text-xs text-neutral-200">BS IT, University of Sargodha</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Live CV Viewer & Download Strip -->
+          <div class="obsidian-card px-6 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-3.5">
+              <span class="w-9 h-9 rounded-full border border-[#D4AF37]/45 bg-[#D4AF37]/10 flex items-center justify-center shrink-0">
+                <i data-lucide="file-text" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </span>
+              <div>
+                <p class="text-xs uppercase tracking-[0.18em] text-white">Curriculum Vitae</p>
+                <p class="text-[11px] text-neutral-400 font-light mt-0.5">
+                  Click to view my full CV directly in your browser or save a PDF copy.
+                </p>
+              </div>
+            </div>
+            <div class="flex flex-wrap items-center gap-2.5 shrink-0">
+              <a
+                href="./assets/Malik_Asasa_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-cta relative inline-flex items-center justify-center gap-2 px-4 py-2 rounded-full overflow-hidden border border-[#D4AF37]/65 text-[10px] uppercase tracking-[0.18em] text-white transition-colors duration-500 hover:border-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] group whitespace-nowrap"
+              >
+                <span
+                  class="absolute inset-0 bg-[#D4AF37] w-full h-full -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0"
+                  aria-hidden="true"
+                ></span>
+                <i data-lucide="eye" class="relative z-10 w-3.5 h-3.5 text-[#D4AF37] transition-colors duration-500 group-hover:text-[#050505]" aria-hidden="true"></i>
+                <span class="relative z-10 transition-colors duration-500 group-hover:text-[#050505] font-medium">View CV</span>
+              </a>
+              <a
+                href="./assets/Malik_Asasa_CV.pdf"
+                download="Malik_Asasa_CV.pdf"
+                class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2 rounded-full border border-white/15 text-[10px] uppercase tracking-[0.18em] text-neutral-300 hover:border-[#D4AF37]/65 hover:text-[#D4AF37] transition-colors duration-300 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] whitespace-nowrap"
+                title="Download Malik Asasa CV (PDF)"
+              >
+                <i data-lucide="download" class="w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+                <span>PDF</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 02. TECHNICAL SKILLS ==================== -->
+    <section id="skills" class="scroll-mt-8 px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-[1440px] mx-auto">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+              02 / Technical Skills
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-white tracking-tight">
+              Core <span class="italic text-[#D4AF37]">Capabilities</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+            Verified technical foundations across machine learning, backend engineering, and collaborative development tooling.
+          </p>
+        </div>
+
+        <!-- 3-Column Skill Categories -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+          <!-- Category 1: AI & Machine Learning -->
+          <article class="obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10">
+                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]">01 / AI &amp; ML</span>
+                <i data-lucide="cpu" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-2xl text-white mt-5 mb-4">
+                AI &amp; Machine Learning
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li class="skill-pill">Machine Learning</li>
+                <li class="skill-pill">Deep Learning</li>
+                <li class="skill-pill">Computer Vision</li>
+                <li class="skill-pill">Image Classification</li>
+                <li class="skill-pill">Image Preprocessing</li>
+                <li class="skill-pill">Model Training &amp; Fine-Tuning</li>
+                <li class="skill-pill">Transfer Learning</li>
+                <li class="skill-pill">Model Evaluation</li>
+                <li class="skill-pill">CNNs</li>
+                <li class="skill-pill">Image Recognition</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Category 2: Python, Libraries & Backend -->
+          <article class="obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10">
+                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]">02 / Backend &amp; Libraries</span>
+                <i data-lucide="terminal" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-2xl text-white mt-5 mb-4">
+                Programming &amp; Backend
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li class="skill-pill">Python</li>
+                <li class="skill-pill">Flask</li>
+                <li class="skill-pill">REST APIs</li>
+                <li class="skill-pill">API Development</li>
+                <li class="skill-pill">SQL</li>
+                <li class="skill-pill">OpenCV</li>
+                <li class="skill-pill">NumPy</li>
+                <li class="skill-pill">Pandas</li>
+                <li class="skill-pill">Scikit-learn</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Category 3: Tools & Platforms -->
+          <article class="obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10">
+                <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]">03 / Workflow</span>
+                <i data-lucide="layers" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </div>
+              <h3 class="font-display text-2xl text-white mt-5 mb-4">
+                Tools &amp; Platforms
+              </h3>
+              <ul class="flex flex-wrap gap-2">
+                <li class="skill-pill">Git</li>
+                <li class="skill-pill">GitHub</li>
+                <li class="skill-pill">Jupyter Notebook</li>
+                <li class="skill-pill">Google Colab</li>
+                <li class="skill-pill">VS Code</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03. FEATURED PROJECTS ==================== -->
+    <section id="projects" class="scroll-mt-8 px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-[1440px] mx-auto">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+              03 / Featured Projects
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-white tracking-tight">
+              Selected <span class="italic text-[#D4AF37]">Systems &amp; Builds</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+            Five projects spanning Computer Vision, Deep Learning, multi-tenant SaaS operations, and live production web delivery.
+          </p>
+        </div>
+
+        <!-- Balanced Responsive 5-Card Project Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+          <!-- Project 1: PlantGuard AI -->
+          <article class="project-card obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#D4AF37]">01</span>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-neutral-400 text-right">
+                  Artificial Intelligence / Machine Learning
+                </span>
+              </div>
+              <h3 class="font-display text-2xl text-white tracking-tight mb-3">
+                PlantGuard AI
+              </h3>
+              <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light">
+                An AI-powered plant disease detection project using Deep Learning and Computer Vision to classify diseases across 71 plant and crop leaf classes (96.96% test accuracy).
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 space-y-4">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.22em] text-neutral-500 mb-2.5">Technologies</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="tech-tag">Python</li>
+                  <li class="tech-tag">PyTorch</li>
+                  <li class="tech-tag">EfficientNet-B0</li>
+                  <li class="tech-tag">Computer Vision</li>
+                  <li class="tech-tag">Google Colab</li>
+                </ul>
+              </div>
+              <a
+                href="https://github.com/asasa0x/plant-detection-project"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-neutral-300 hover:text-[#D4AF37] transition-colors duration-300"
+              >
+                <svg class="w-3.5 h-3.5 text-[#D4AF37] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>Repository</span>
+                <i data-lucide="arrow-up-right" class="social-arrow w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2: DeepFake Detection -->
+          <article class="project-card obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <div class="flex items-center gap-2.5">
+                  <span class="font-mono text-[10px] tracking-[0.2em] text-[#D4AF37]">02</span>
+                  <span class="text-[9px] uppercase tracking-[0.16em] px-2 py-0.5 rounded-full border border-white/15 text-neutral-300">
+                    FYP
+                  </span>
+                </div>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-neutral-400 text-right">
+                  Computer Vision / Deep Learning
+                </span>
+              </div>
+              <h3 class="font-display text-2xl text-white tracking-tight mb-3">
+                DeepFake Detection
+              </h3>
+              <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light">
+                A human-face deepfake detection system designed to distinguish real and manipulated facial images using preprocessing pipelines and facial region analysis.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 space-y-4">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.22em] text-neutral-500 mb-2.5">Technologies</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="tech-tag">Python</li>
+                  <li class="tech-tag">Flask</li>
+                  <li class="tech-tag">EfficientNet-B0</li>
+                  <li class="tech-tag">YuNet</li>
+                  <li class="tech-tag">OpenCV</li>
+                  <li class="tech-tag">Deep Learning</li>
+                </ul>
+              </div>
+              <a
+                href="https://github.com/asasa0x/Deep-fake-detection"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-neutral-300 hover:text-[#D4AF37] transition-colors duration-300"
+              >
+                <svg class="w-3.5 h-3.5 text-[#D4AF37] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>Repository</span>
+                <i data-lucide="arrow-up-right" class="social-arrow w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3: Feed Mill ERP SaaS -->
+          <article class="project-card obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#D4AF37]">03</span>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-neutral-400 text-right">
+                  SaaS / Full-Stack Development
+                </span>
+              </div>
+              <h3 class="font-display text-2xl text-white tracking-tight mb-3">
+                Feed Mill ERP SaaS
+              </h3>
+              <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light">
+                A multi-tenant Feed Mill ERP platform designed for branch/warehouse operations, production formulas (BOM), batch tracking, inventory, accounting, payroll, and financial reporting.
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 space-y-4">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.22em] text-neutral-500 mb-2.5">Technologies</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="tech-tag">Python</li>
+                  <li class="tech-tag">Flask</li>
+                  <li class="tech-tag">PostgreSQL</li>
+                  <li class="tech-tag">Next.js</li>
+                  <li class="tech-tag">React</li>
+                  <li class="tech-tag">TypeScript</li>
+                  <li class="tech-tag">REST APIs</li>
+                </ul>
+              </div>
+              <a
+                href="https://github.com/asasa0x/feed-mill-erp-saas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-neutral-300 hover:text-[#D4AF37] transition-colors duration-300"
+              >
+                <svg class="w-3.5 h-3.5 text-[#D4AF37] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>Repository</span>
+                <i data-lucide="arrow-up-right" class="social-arrow w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 4: Restaurant Money Engine SaaS -->
+          <article class="project-card obsidian-card p-6 sm:p-7 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex items-center justify-between gap-3 mb-4">
+                <span class="font-mono text-[10px] tracking-[0.2em] text-[#D4AF37]">04</span>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-neutral-400 text-right">
+                  SaaS / Business Management
+                </span>
+              </div>
+              <h3 class="font-display text-2xl text-white tracking-tight mb-3">
+                Restaurant Money Engine SaaS
+              </h3>
+              <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light">
+                A multi-tenant restaurant management and financial operations platform covering item-sales logging APIs, QR-based ordering, billing, authentication, and automated testing (65/65 tests passing).
+              </p>
+            </div>
+            <div class="pt-4 border-t border-white/10 space-y-4">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.22em] text-neutral-500 mb-2.5">Technologies</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="tech-tag">Python</li>
+                  <li class="tech-tag">Flask</li>
+                  <li class="tech-tag">Supabase</li>
+                  <li class="tech-tag">PostgreSQL</li>
+                  <li class="tech-tag">Vercel</li>
+                  <li class="tech-tag">REST APIs</li>
+                </ul>
+              </div>
+              <a
+                href="https://github.com/asasa0x/restaurant-money-engine"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-[11px] uppercase tracking-[0.16em] text-neutral-300 hover:text-[#D4AF37] transition-colors duration-300"
+              >
+                <svg class="w-3.5 h-3.5 text-[#D4AF37] shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                <span>Repository</span>
+                <i data-lucide="arrow-up-right" class="social-arrow w-3.5 h-3.5 text-[#D4AF37]" aria-hidden="true"></i>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 5: Global Quran Online Academy (LIVE WEBSITE Spotlight spanning 2 columns on md/lg) -->
+          <article class="project-card obsidian-card obsidian-card-live md:col-span-2 lg:col-span-2 p-6 sm:p-8 flex flex-col justify-between gap-6 reveal-up">
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+                <div class="flex items-center gap-3">
+                  <span class="font-mono text-[10px] tracking-[0.2em] text-[#D4AF37]">05</span>
+                  <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-[#D4AF37]/45 bg-[#D4AF37]/10 text-[10px] uppercase tracking-[0.18em] text-[#D4AF37]">
+                    <span class="relative flex h-2 w-2" aria-hidden="true">
+                      <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#D4AF37] opacity-75"></span>
+                      <span class="relative inline-flex rounded-full h-2 w-2 bg-[#D4AF37]"></span>
+                    </span>
+                    <span>Live Website</span>
+                  </span>
+                </div>
+                <span class="text-[10px] uppercase tracking-[0.16em] text-neutral-400">
+                  Live Website / Web Development
+                </span>
+              </div>
+
+              <h3 class="font-display text-2xl sm:text-3xl text-white tracking-tight mb-3">
+                Global Quran Online Academy
+              </h3>
+              <p class="max-w-2xl text-xs sm:text-sm leading-relaxed text-neutral-200/95 font-light">
+                A live online Quran education platform offering Quran learning services.
+              </p>
+            </div>
+
+            <div class="pt-5 border-t border-white/10 flex flex-col sm:flex-row sm:items-end justify-between gap-5">
+              <div>
+                <p class="text-[9px] uppercase tracking-[0.22em] text-neutral-500 mb-2.5">Technologies</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="tech-tag">Python</li>
+                  <li class="tech-tag">Flask</li>
+                  <li class="tech-tag">Jinja2</li>
+                  <li class="tech-tag">HTML</li>
+                  <li class="tech-tag">CSS</li>
+                </ul>
+              </div>
+
+              <!-- Functional Verified Live Website Button -->
+              <a
+                href="https://globalquranonlineacademy.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="pill-cta relative inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full overflow-hidden border border-[#D4AF37]/70 text-[11px] uppercase tracking-[0.16em] text-white transition-colors duration-500 hover:border-[#D4AF37] focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] group shrink-0 self-start sm:self-end"
+              >
+                <span
+                  class="absolute inset-0 bg-[#D4AF37] w-full h-full -translate-x-full group-hover:translate-x-0 transition-transform duration-500 ease-out z-0"
+                  aria-hidden="true"
+                ></span>
+                <span class="relative z-10 transition-colors duration-500 group-hover:text-[#050505] font-medium whitespace-nowrap">
+                  Live Website
+                </span>
+                <i
+                  data-lucide="external-link"
+                  class="relative z-10 w-3.5 h-3.5 text-[#D4AF37] transition-colors duration-500 group-hover:text-[#050505]"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04. EDUCATION & PROFESSIONAL JOURNEY ==================== -->
+    <section id="journey" class="scroll-mt-8 px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+
+        <!-- Left Column: Education & Certifications -->
+        <div id="education" class="lg:col-span-5 space-y-6 reveal-up">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+              04A / Education
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl text-white tracking-tight mb-6">
+              Academic <span class="italic text-[#D4AF37]">Foundation</span>
+            </h2>
+
+            <article class="obsidian-card p-6 sm:p-7 space-y-5">
+              <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10">
+                <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#D4AF37]">2022 &ndash; 2026</span>
+                <span class="w-9 h-9 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 flex items-center justify-center">
+                  <i data-lucide="graduation-cap" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+                </span>
+              </div>
+              <div>
+                <h3 class="font-display text-2xl text-white tracking-tight">
+                  BS Information Technology
+                </h3>
+                <p class="text-sm text-[#D4AF37] mt-2">
+                  University of Sargodha
+                </p>
+                <p class="text-xs text-neutral-400 font-light mt-1.5">
+                  Sargodha, Punjab, Pakistan
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Verified Certifications from CV -->
+          <article class="obsidian-card p-6 sm:p-7 space-y-4">
+            <div class="flex items-center justify-between gap-4 pb-3 border-b border-white/10">
+              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#D4AF37]">Certifications</span>
+              <i data-lucide="award" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+            </div>
+            <ul class="space-y-3.5 text-xs">
+              <li>
+                <p class="text-neutral-100 font-medium">Certificate in Artificial Intelligence &amp; Machine Learning (AI/ML)</p>
+                <p class="text-[11px] text-neutral-400 font-light mt-0.5">Technical Education &amp; Vocational Training Authority (TEVTA)</p>
+              </li>
+              <li>
+                <p class="text-neutral-100 font-medium">ISPR Summer Internship Program Certificate</p>
+                <p class="text-[11px] text-neutral-400 font-light mt-0.5">Inter-Services Public Relations (ISPR)</p>
+              </li>
+              <li>
+                <p class="text-neutral-100 font-medium">UI/UX Design &amp; Data Analyst Courses</p>
+                <p class="text-[11px] text-neutral-400 font-light mt-0.5">Coursera</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Right Column: Experience / Professional Journey -->
+        <div class="lg:col-span-7 reveal-up">
+          <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+            04B / Experience &amp; Professional Journey
+          </p>
+          <h2 class="font-display text-3xl sm:text-4xl text-white tracking-tight mb-6">
+            Engineering <span class="italic text-[#D4AF37]">Progression</span>
+          </h2>
+
+          <div class="space-y-4">
+            <article class="obsidian-card p-6 flex gap-4 sm:gap-5">
+              <span class="font-mono text-xs text-[#D4AF37] pt-1 shrink-0">01</span>
+              <div>
+                <div class="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 class="font-display text-xl text-white">
+                    Inter-Services Public Relations (ISPR) &ndash; Intern
+                  </h3>
+                  <span class="font-mono text-[10px] uppercase tracking-[0.16em] text-[#D4AF37]">
+                    Nationwide Summer Program
+                  </span>
+                </div>
+                <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light mt-2">
+                  Selected for the nationwide summer internship program. Participated in structured institutional sessions, team collaboration activities, and technical workflow tasks.
+                </p>
+              </div>
+            </article>
+
+            <article class="obsidian-card p-6 flex gap-4 sm:gap-5">
+              <span class="font-mono text-xs text-[#D4AF37] pt-1 shrink-0">02</span>
+              <div>
+                <h3 class="font-display text-xl text-white">
+                  Deep Learning &amp; Computer Vision Systems
+                </h3>
+                <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light mt-2">
+                  Developing end-to-end computer vision workflows covering image preprocessing, model training, fine-tuning, and inference with PyTorch, EfficientNet-B0, OpenCV, and YuNet across PlantGuard AI and DeepFake Detection.
+                </p>
+              </div>
+            </article>
+
+            <article class="obsidian-card p-6 flex gap-4 sm:gap-5">
+              <span class="font-mono text-xs text-[#D4AF37] pt-1 shrink-0">03</span>
+              <div>
+                <h3 class="font-display text-xl text-white">
+                  Full-Stack SaaS &amp; Python Backend Architecture
+                </h3>
+                <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light mt-2">
+                  Designing multi-tenant business applications, REST APIs, and relational PostgreSQL &amp; Supabase architectures using Python, Flask, Next.js, React, and TypeScript for Feed Mill ERP SaaS and Restaurant Money Engine SaaS.
+                </p>
+              </div>
+            </article>
+
+            <article class="obsidian-card p-6 flex gap-4 sm:gap-5">
+              <span class="font-mono text-xs text-[#D4AF37] pt-1 shrink-0">04</span>
+              <div>
+                <h3 class="font-display text-xl text-white">
+                  Production Web Application Delivery
+                </h3>
+                <p class="text-xs sm:text-[13px] leading-relaxed text-neutral-300/90 font-light mt-2">
+                  Building and deploying live Python/Flask web applications using Jinja2, HTML, and CSS, including the live Global Quran Online Academy platform.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 05. CONTACT ME & SOCIAL LINKS ==================== -->
+    <section id="contact" class="scroll-mt-8 px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-16 md:py-24 border-t border-white/10">
+      <div class="max-w-[1440px] mx-auto">
+
+        <!-- Section Header -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.26em] text-[#D4AF37] mb-3 font-mono">
+              05 / Contact Me
+            </p>
+            <h2 class="font-display text-3xl sm:text-4xl md:text-5xl text-white tracking-tight">
+              Start a <span class="italic text-[#D4AF37]">Conversation</span>
+            </h2>
+          </div>
+          <p class="max-w-md text-xs sm:text-sm text-neutral-400 font-light leading-relaxed">
+            Open to AI/ML engineering opportunities, Python backend development, and collaborative software projects.
+          </p>
+        </div>
+
+        <!-- Verified Channels Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+          <!-- 1. GitHub (Verified Functional Link) -->
+          <a
+            href="https://github.com/asasa0x"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="obsidian-card project-card group p-6 flex flex-col justify-between gap-6 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] reveal-up"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 flex items-center justify-center">
+                <svg class="w-4 h-4 text-[#D4AF37]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+              </span>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 transition-all duration-300 group-hover:text-[#D4AF37] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">GitHub</p>
+              <p class="font-display text-xl text-white group-hover:text-[#D4AF37] transition-colors duration-300">
+                @asasa0x
+              </p>
+              <p class="text-[11px] text-neutral-400 font-light mt-1">
+                github.com/asasa0x
+              </p>
+            </div>
+          </a>
+
+          <!-- 2. LinkedIn (Pending Profile URL — No Invented URL) -->
+          <div class="obsidian-card p-6 flex flex-col justify-between gap-6 reveal-up">
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-full border border-white/15 bg-white/[0.03] flex items-center justify-center">
+                <svg class="w-4 h-4 text-[#D4AF37]/80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+              </span>
+              <span class="text-[9px] uppercase tracking-[0.18em] px-2.5 py-1 rounded-full border border-white/15 text-neutral-400">
+                Link Pending
+              </span>
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">LinkedIn</p>
+              <p class="font-display text-xl text-white">
+                Malik Asasa
+              </p>
+              <p class="text-[11px] text-neutral-400 font-light mt-1">
+                Profile URL to be added once provided.
+              </p>
+            </div>
+          </div>
+
+          <!-- 3. View CV (Verified Live PDF Viewer Link) -->
+          <a
+            href="./assets/Malik_Asasa_CV.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="obsidian-card project-card group p-6 flex flex-col justify-between gap-6 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] reveal-up"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 flex items-center justify-center">
+                <i data-lucide="file-text" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </span>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 transition-all duration-300 group-hover:text-[#D4AF37] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">Curriculum Vitae</p>
+              <p class="font-display text-xl text-white group-hover:text-[#D4AF37] transition-colors duration-300">
+                View CV
+              </p>
+              <p class="text-[11px] text-neutral-400 font-light mt-1">
+                Opens full PDF directly in browser
+              </p>
+            </div>
+          </a>
+
+          <!-- 4. Direct Email & Phone (Verified from CV) -->
+          <a
+            href="mailto:hafizasasa1234@gmail.com"
+            class="obsidian-card project-card group p-6 flex flex-col justify-between gap-6 focus:outline-none focus-visible:ring-1 focus-visible:ring-[#D4AF37] reveal-up"
+          >
+            <div class="flex items-center justify-between">
+              <span class="w-10 h-10 rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/10 flex items-center justify-center">
+                <i data-lucide="mail" class="w-4 h-4 text-[#D4AF37]" aria-hidden="true"></i>
+              </span>
+              <i
+                data-lucide="arrow-up-right"
+                class="w-4 h-4 text-neutral-500 transition-all duration-300 group-hover:text-[#D4AF37] group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                aria-hidden="true"
+              ></i>
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-[0.2em] text-[#D4AF37] mb-1">Email &amp; Phone</p>
+              <p class="font-display text-lg text-white group-hover:text-[#D4AF37] transition-colors duration-300 break-all">
+                hafizasasa1234@gmail.com
+              </p>
+              <p class="text-[11px] text-neutral-400 font-light mt-1">
+                +92 310 6614799 &middot; Sargodha, Pakistan
+              </p>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER (4-Column Structured Layout) ==================== -->
+    <footer class="w-full px-6 sm:px-10 md:px-12 lg:px-14 xl:px-16 py-10 md:py-12 border-t border-white/10 bg-[#050505]/95">
+      <div class="max-w-[1440px] mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-10 items-start">
+
+        <!-- Column 1: Bio -->
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]/85 mb-3">
+            Malik Asasa
+          </p>
+          <p class="max-w-xs text-xs leading-relaxed text-neutral-400 font-light">
+            AI &amp; Machine Learning Engineer, Python Developer, and Computer Vision Enthusiast building practical AI solutions and scalable software systems from Sargodha, Pakistan.
+          </p>
+        </div>
+
+        <!-- Column 2: Core Technologies (2-Column Grid) -->
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]/85 mb-3">
+            Core Stack
+          </p>
+          <ul class="grid grid-cols-2 gap-x-4 gap-y-2 text-xs text-neutral-300 font-light">
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>Python</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>PyTorch</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>Flask</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>Computer Vision</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>SQL &amp; REST APIs</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="w-1 h-1 rounded-full bg-[#D4AF37]/75" aria-hidden="true"></span>
+              <span>Deep Learning</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Verified External & Section Links -->
+        <div>
+          <p class="text-[10px] uppercase tracking-[0.22em] text-[#D4AF37]/85 mb-3">
+            Verified Links
+          </p>
+          <ul class="flex flex-col gap-2 text-xs">
+            <li>
+              <a
+                href="https://github.com/asasa0x"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+              >
+                <span>GitHub (@asasa0x)</span>
+                <i
+                  data-lucide="arrow-up-right"
+                  class="social-arrow w-3.5 h-3.5 text-[#D4AF37]"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://globalquranonlineacademy.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+              >
+                <span>Global Quran Online Academy</span>
+                <i
+                  data-lucide="arrow-up-right"
+                  class="social-arrow w-3.5 h-3.5 text-[#D4AF37]"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="./assets/Malik_Asasa_CV.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link group inline-flex items-center gap-1.5 text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+              >
+                <span>View CV (PDF)</span>
+                <i
+                  data-lucide="arrow-up-right"
+                  class="social-arrow w-3.5 h-3.5 text-[#D4AF37]"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+            <li>
+              <a
+                href="#top"
+                class="social-link group inline-flex items-center gap-1.5 text-neutral-300 transition-colors duration-300 hover:text-[#D4AF37]"
+              >
+                <span>Back to Top</span>
+                <i
+                  data-lucide="arrow-up-right"
+                  class="social-arrow w-3.5 h-3.5 text-[#D4AF37]"
+                  aria-hidden="true"
+                ></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Copyright & Personal Branding -->
+        <div class="flex flex-col sm:items-start lg:items-end justify-between lg:text-right">
+          <p class="font-display text-3xl md:text-4xl text-white/95 tracking-tight leading-none">
+            &copy; <span id="copyright-year">2026</span>
+          </p>
+          <p class="text-[11px] uppercase tracking-[0.22em] text-neutral-200 mt-3">
+            Malik Asasa
+          </p>
+          <p class="text-[10px] tracking-[0.14em] text-neutral-500 mt-1.5 italic font-display">
+            Sargodha, Pakistan
+          </p>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Three.js r128 CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Application Scripts -->
+  <script src="./js/scene.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
